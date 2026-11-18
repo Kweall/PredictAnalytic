@@ -4,7 +4,7 @@
 
 ## Данные
 
-data_train.csv, target_train.csv, data_test_small.csv и target_test_small.csv из задания. Если файлов нет в папке data, ноутбук сам скачает их с Google Drive.
+data_train.csv, target_train.csv, data_test_small.csv и target_test_small.csv из задания, ноутбук сам скачает их с Google Drive.
 
 ## Запуск
 
