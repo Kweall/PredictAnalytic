@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/
+*.zip
+outputs/*
+!outputs/clusters.csv
+!outputs/forecast_by_cluster.csv
+!outputs/forecast_details.csv
+!outputs/submission.csv
+!outputs/control_metrics.csv
